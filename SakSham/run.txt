@@ -1,0 +1,14 @@
+cd back -> node server.js
+cd front-> npm run dev
+cd admin -> npm run dev
+
+be sure to npm install in each folder
+
+
+need mongodb running in background
+admin credentials:
+user -> aksh@gmail.com  
+pass -> 123qwe
+
+user can signup
+or seed.js in mongodb
